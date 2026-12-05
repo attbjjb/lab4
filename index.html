@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Список для чтения</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Список для чтения</h1>
+
+    <form id="add-form" class="add-form">
+      <input
+        type="text"
+        id="title-input"
+        placeholder="Название книги или статьи"
+        autocomplete="off"
+      >
+      <button type="submit">Добавить</button>
+    </form>
+
+    <div id="message" class="message" role="status" aria-live="polite"></div>
+
+    <div class="filters" id="filters">
+      <button type="button" class="filter-btn active" data-filter="all">Все</button>
+      <button type="button" class="filter-btn" data-filter="unread">К прочтению</button>
+      <button type="button" class="filter-btn" data-filter="read">Прочитано</button>
+    </div>
+
+    <ul id="list" class="list"></ul>
+    <p id="empty" class="empty hidden">В этом режиме записей нет.</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
